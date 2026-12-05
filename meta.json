@@ -1,0 +1,21 @@
+{
+  "repo": "kernelsu-android-root-windows-guide-setup",
+  "product": "KernelSU Android Root Windows Guide",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "kernelsu-android-root",
+    "kernelsu-android-root-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "KernelSU Android Root Windows Guide Setup"
+}
